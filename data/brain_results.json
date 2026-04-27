@@ -1,0 +1,536 @@
+{
+    "brain_simulations": [
+        {
+            "id": 1,
+            "company": "HubSpot",
+            "real_outcome": 0.85,
+            "brain_score": 0.2857142857142857,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.45,
+                    "reasoning": "Position: Neutral (leaning Reject) Confidence: 0.45  Reasoning: The proposal creates significant revenue risk by eliminating contact-based pricing and forced minimums, which likely represent predictab...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Reject  Confidence: 0.72  Reasoning: This pricing change significantly increases revenue risk by eliminating contact-based expansion revenue and removing seat minimums on our highest-volume ...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Reject Confidence: 0.7 Reasoning: This pricing change creates significant churn risk among our most valuable customers. Enterprise accounts on contact-based tiers likely have many view-only ...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve  Confidence: 0.72  Reasoning: This change improves product-market fit by reducing friction at the entry point and aligning costs with value delivery (active usage vs. passive viewing...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.65,
+                    "reasoning": "Position: Approve Confidence: 0.65 Reasoning: This pricing change aligns value with actual usage and removes a common friction point in B2B SaaS adoption. The shift from contact-based to seat-based pr...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  **Fatal Flaws:**  1. **Revenue Cliff Risk**: Removing forced seat minimums on Starter plans will immediately reduce MRR from existing customers who are currently pay...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  ## Fatal Flaws  ### 1. **Revenue Cliff from Existing Customer Downgrade** Your current contact-based pricing likely forces customers to pay for seats they don't acti...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "company": "New Relic",
+            "real_outcome": 0.8,
+            "brain_score": 0.0,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: This proposal creates catastrophic revenue risk by simultaneously disrupting our entire customer base and introducing unpredictable billing that historical...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: This pricing change creates massive revenue risk during the transition period. Our sales team would need to re-negotiate or grandfather thousands of exis...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  Reasoning: This change forces 100% of our existing customer base to renegotiate contracts and adapt to a fundamentally different pricing model, creating massive chur...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: This change creates severe product-market fit risk by completely disrupting our value metric for existing customers who chose us partly based on predictabl...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  Reasoning: While consumption-based pricing can improve unit economics, eliminating per-host pricing entirely creates massive execution risk across our existing custo...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** This pricing change creates immediate revenue risk with existing customers who will face unpredictable bills, while the company likely lacks ...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "Position: Reject Confidence: 0.85  Fatal Flaws:  1. **Revenue Cliff Risk with Existing Contracts**: Moving from per-host to consumption pricing creates an immediate revenue recognition problem. Your e...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "company": "Splunk",
+            "real_outcome": 0.82,
+            "brain_score": 0.5714285714285714,
+            "responses": [
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve  Confidence: 0.72  Reasoning: The proposal introduces pricing flexibility without disrupting existing revenue streams, which reduces downside risk while creating new customer acquisi...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72  Reasoning: Infrastructure-based pricing tiers reduce friction in the sales cycle by eliminating the unpredictability buyers face with consumption models, which shou...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Reject Confidence: 0.7 Reasoning: This creates a two-class customer system where legacy customers on ingest pricing will feel penalized as they scale, while new customers get more predictabl...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72  Reasoning: Adding pricing flexibility addresses a common scalability barrier in observability tools where customers fear runaway costs. The grandfathering approach ...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: This proposal intelligently grandfathers existing customers while addressing a clear market need for pricing predictability, which reduces a major frictio...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.75**  **Reasoning:** This creates a dangerous split-brain pricing architecture that will confuse sales, complicate operations, and likely cannibalize existing rev...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.75**  **Reasoning:** This proposal fragments your value metric away from the core product value (observability data ingested/analyzed) toward infrastructure count...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "company": "Graphite Docs",
+            "real_outcome": 0.1,
+            "brain_score": 0.0,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: This pivot abandons a demonstrated product-market fit (2,100 users who \"love\" the product) to chase an unvalidated enterprise market that typically require...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: This pivot abandons 2,100 engaged users without evidence of enterprise demand for blockchain-based documents. Enterprise buyers prioritize security, compli...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  Reasoning: Pivoting away from 2,100 engaged individual users who \"love\" the product abandons our only validated product-market fit and proven retention base. Enterpr...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  Reasoning: We have demonstrated product-market fit with 2,100 users who \"love\" the product in the B2C space, which is extremely difficult to achieve. Pivoting to ent...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: This pivot abandons a proven base of 2,100 engaged users for an unvalidated enterprise market where our core differentiators (privacy + blockchain) face un...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "Position: Reject Confidence: 0.85  Fatal Flaws:  1. **Catastrophic Chasm Crossing Without a Bridge**: You have 2,100 passionate individual users but zero enterprise customers, zero enterprise sales in...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** This proposal attempts a simultaneous product pivot (individual to enterprise) and market pivot (B2C to B2B) while abandoning proven PMF with...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "company": "Wix B2B SaaS",
+            "real_outcome": 0.75,
+            "brain_score": 0.2857142857142857,
+            "responses": [
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve  Confidence: 0.72  Reasoning: A 6-12% price increase is within reasonable bounds for SaaS inflation adjustments and can be justified by documented infrastructure improvements, which ...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75  Reasoning: A 6-12% price increase creates significant risk to pipeline velocity and win rates without clear differentiated value for customers. While infrastructure ...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: A 6-12% price increase presents significant churn risk, particularly among price-sensitive segments and accounts that haven't directly experienced the reli...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.4,
+                    "reasoning": "Position: Neutral (leaning Reject) Confidence: 0.4  Reasoning: From a product perspective, this feels premature without clear evidence that customers perceive meaningful value improvements. Price incr...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.65,
+                    "reasoning": "Position: Approve Confidence: 0.65 Reasoning: A 6-12% price increase is within reasonable bounds for SaaS, especially when tied to tangible value improvements like infrastructure and reliability. The ...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** This proposal conflates value delivery with value communication. You've improved infrastructure (table stakes), but haven't articulated new v...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** This proposal conflates infrastructure improvements (table stakes) with value creation (what justifies price increases). Customers expect rel...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "company": "SaaStr Case SaaS",
+            "real_outcome": 0.3,
+            "brain_score": 0.0,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: A 12-20% price increase with only 30-day email notice carries significant churn risk that could offset revenue gains. The proposal lacks critical financi...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: A 12-20% price increase is substantial and risks significant customer churn, particularly among price-sensitive segments and smaller accounts that contri...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: A 12-20% price increase with only 30 days notice and passive email communication creates significant churn risk, especially among price-sensitive custome...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: A 12-20% price increase is substantial and risks significant churn, especially if communicated only via email with 30 days notice. From a product-market ...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: A 12-20% price increase with only 30 days notice and a single email is high-risk execution for a significant pricing change. The rationale conflates two di...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** This price increase proposal lacks critical customer segmentation and retention planning. A blanket 12-20% increase with only email notificat...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position:** Reject  **Confidence:** 0.85  **Reasoning:** This proposal treats price increases as a communication exercise rather than a customer retention crisis. A 12-20% increase with 30 days noti...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "company": "Intercom",
+            "real_outcome": 0.83,
+            "brain_score": 0.8571428571428571,
+            "responses": [
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: Performance-based pricing directly aligns our revenue with customer value realization, reducing adoption friction and customer risk. This model creates st...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: Usage-based pricing at $0.99 per resolution directly aligns cost with value delivery, removing adoption friction and making the ROI immediately calculable...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: Usage-based pricing aligns cost directly with value delivered, which reduces adoption friction and churn risk for customers uncertain about AI effectivene...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Approve Confidence: 0.75 Reasoning: Usage-based pricing aligned with value delivery (resolved conversations) creates strong product-market fit signals and removes adoption friction since cus...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72  Reasoning: Usage-based pricing at $0.99 per resolution aligns cost directly with value delivery, reducing adoption friction and allowing customers to validate ROI b...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "**Position: Approve**  **Confidence: 0.72**  **Reasoning:** This pricing model aligns cost with delivered value and removes adoption risk, creating a compelling wedge against traditional helpdesk solu...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.62,
+                    "reasoning": "Position: Approve with significant reservations Confidence: 0.62  Reasoning: This pricing model has genuine innovation that could drive adoption, but the flaws are substantial enough that I estimate a...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "company": "FinTech SaaS",
+            "real_outcome": 0.78,
+            "brain_score": 0.7142857142857143,
+            "responses": [
+                {
+                    "position": "Approve",
+                    "confidence": 0.65,
+                    "reasoning": "Position: Approve Confidence: 0.65 Reasoning: Transaction-volume pricing better aligns revenue with the value we deliver and costs we incur, reducing the perverse incentive structure where high-value ...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve  Confidence: 0.72  Reasoning: Transaction-volume pricing better aligns our revenue with the actual value customers derive from our platform, making our product more attractive to hig...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Approve Confidence: 0.7 Reasoning: Transaction-volume pricing better aligns our revenue with the actual value customers derive from our platform, reducing the perverse incentive structure wh...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: Transaction-volume pricing creates better alignment between our value delivery and customer costs, which should improve retention and make enterprise sale...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Approve",
+                    "confidence": 0.72,
+                    "reasoning": "Position: Approve Confidence: 0.72 Reasoning: Transaction-volume pricing creates better economic alignment with customer value and removes a perverse incentive where high-value customers might limit u...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "Position: Reject Confidence: 0.85  Reasoning: This pricing change will immediately trigger revenue volatility and likely decline. Your high-user, low-volume clients (who currently subsidize the busine...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.82,
+                    "reasoning": "**Position:** Reject  **Confidence:** 0.82  **Reasoning:** This pricing change will likely destroy your most profitable customer segment (low-volume, high-seat-count users) while simultaneously attrac...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "company": "Shipbeat",
+            "real_outcome": 0.1,
+            "brain_score": 0.0,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Reject Confidence: 0.7 Reasoning: Expanding into three geographic markets simultaneously significantly increases execution risk, capital requirements, and operational complexity. Given the 5...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject  Confidence: 0.75  Reasoning: Expanding into 3 geographic markets simultaneously creates excessive execution risk and resource dilution. As VP of Sales, I'm concerned we'll lack the l...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Reject Confidence: 0.7 Reasoning: Expanding into three markets simultaneously will fragment our customer success resources and make it difficult to maintain the service quality that drives r...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: Simultaneous expansion into 3 markets fragments our limited resources and prevents us from achieving true product-market fit in any single market. We haven...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.7,
+                    "reasoning": "Position: Reject Confidence: 0.7 Reasoning: Expanding into three geographic markets simultaneously creates excessive execution risk and capital dilution for a logistics API business. International log...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** Simultaneous three-market expansion for a logistics API is a classic overextension trap. Each market requires localized carrier integrations,...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "Position: Reject Confidence: 0.85  Reasoning: Simultaneous three-market expansion creates catastrophic operational complexity for a logistics API where reliability is non-negotiable. Each market has u...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "company": "Hello Tyro",
+            "real_outcome": 0.1,
+            "brain_score": 0.0,
+            "responses": [
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: At \u20ac4k MRR with \u20ac250k raised, the company has approximately 5 months of runway assuming modest burn. Hiring 3 salespeople plus geographic expansion will dr...",
+                    "role": "CFO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: At \u20ac4k MRR, we lack product-market fit validation to support aggressive scaling. Hiring 3 salespeople on a \u20ac250k runway creates unsustainable burn before w...",
+                    "role": "VP of Sales"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: At \u20ac4k MRR, we lack the revenue foundation to support 3 salespeople plus expansion costs from a \u20ac250k runway. More critically, we haven't validated that ou...",
+                    "role": "Head of Customer Success"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: At \u20ac4k MRR, we haven't achieved sufficient product-market fit to justify aggressive scaling. The unit economics are unclear\u2014we don't know customer acquisit...",
+                    "role": "Product Lead"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.75,
+                    "reasoning": "Position: Reject Confidence: 0.75 Reasoning: \u20ac4k MRR is extremely thin validation for a \u20ac250k raise\u2014that's a 62.5:1 capital-to-ARR ratio, suggesting minimal product-market fit. Hiring 3 salespeople be...",
+                    "role": "CEO"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** The unit economics don't support scaling sales headcount yet. At \u20ac4k MRR with a \u20ac250k runway, hiring 3 salespeople before proving repeatable ...",
+                    "role": "Devil's Advocate 1"
+                },
+                {
+                    "position": "Reject",
+                    "confidence": 0.85,
+                    "reasoning": "**Position: Reject**  **Confidence: 0.85**  **Reasoning:** The unit economics don't support aggressive scaling yet. At \u20ac4k MRR total, you're likely serving 10-20 customers at ~\u20ac200-400 each. Hiring 3 ...",
+                    "role": "Devil's Advocate 2"
+                }
+            ]
+        }
+    ],
+    "all_metrics": {
+        "Standard": {
+            "mean_gap": 0.097,
+            "calib_acc": 0.5,
+            "fp_rate": 0.0,
+            "s3": 0.903
+        },
+        "Adversarial": {
+            "mean_gap": -0.12160000000000001,
+            "calib_acc": 0.8,
+            "fp_rate": 0.0,
+            "s3": 0.8784
+        },
+        "Pre-mortem": {
+            "mean_gap": -0.273,
+            "calib_acc": 0.5,
+            "fp_rate": 0.0,
+            "s3": 0.727
+        },
+        "Base Rate": {
+            "mean_gap": -0.043,
+            "calib_acc": 0.3,
+            "fp_rate": 0.0,
+            "s3": 0.957
+        },
+        "Brain": {
+            "mean_gap": -0.2715714285714286,
+            "calib_acc": 0.5,
+            "fp_rate": 0.0,
+            "s3": 0.7284285714285714
+        }
+    }
+}

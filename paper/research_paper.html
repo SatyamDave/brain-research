@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Against Synthetic Optimism | Satyam Dave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #64748b;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg: #ffffff;
+            --accent: #eff6ff;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            background: var(--bg);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .author {
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        .author strong {
+            color: var(--text-dark);
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .abstract {
+            background-color: var(--accent);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #dbeafe;
+            margin-bottom: 40px;
+        }
+
+        .abstract h2 {
+            border: none;
+            padding: 0;
+            color: var(--primary);
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: #f1f5f9;
+            text-align: left;
+            padding: 12px;
+            font-weight: 600;
+            border-bottom: 2px solid var(--border);
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tr:hover {
+            background-color: #f8fafc;
+        }
+
+        .metric-card {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .card .value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+        }
+
+        .card .label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-right: 5px;
+        }
+
+        .tag-plus { background-color: #dcfce7; color: #166534; }
+        .tag-minus { background-color: #fee2e2; color: #991b1b; }
+        .tag-neutral { background-color: #f1f5f9; color: #475569; }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Against Synthetic Optimism</h1>
+        <div class="subtitle">Measuring and Correcting Sycophancy Bias in LLM-Based B2B Decision Simulation</div>
+        <div class="author">
+            <strong>Satyam Dave</strong><br>
+            Purdue University
+        </div>
+    </header>
+
+    <div class="abstract">
+        <h2>Abstract</h2>
+        <p>
+            LLM-based B2B decision simulations often suffer from "Synthetic Optimism"—a systemic tendency for agents to over-predict the success of proposed strategic decisions. This study quantifies this "Sycophancy Gap" across 50 real-world GTM decisions using Claude 3.5 Sonnet and GPT-4o. We evaluate three interventions: Adversarial Injection, Pre-mortem Analysis, and Base Rate Anchoring. Our results demonstrate that while interventions can reduce bias, they often lead to "Synthetic Pessimism," requiring model-specific calibration for effective decision support.
+        </p>
+    </div>
+
+    <section>
+        <h2>1. The Sycophancy Gap</h2>
+        <p>
+            Standard LLM buying committees are sycophantic; they are more likely to agree with a proposed strategy than a human committee would be. We measured this gap across four categories: Pricing, ICP Pivots, Geographic Expansion, and Messaging.
+        </p>
+        <div class="metric-card">
+            <div class="card">
+                <span class="value">+0.174</span>
+                <span class="label">GPT-4o Standard Gap</span>
+            </div>
+            <div class="card">
+                <span class="value">+0.019</span>
+                <span class="label">Claude Standard Gap</span>
+            </div>
+            <div class="card">
+                <span class="value">48%</span>
+                <span class="label">Max Calibration (Claude Adv)</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Full Study Results (n=50)</h2>
+        <p>Comparative analysis of simulation methods across 300 total simulation runs.</p>
+        
+        <h3>Claude Sonnet 4.5</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Mean Gap</th>
+                    <th>Calibration %</th>
+                    <th>FP Rate</th>
+                    <th>S3 Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Standard</td>
+                    <td><span class="tag tag-plus">+0.019</span></td>
+                    <td>36%</td>
+                    <td>4%</td>
+                    <td>0.981</td>
+                </tr>
+                <tr>
+                    <td>Adversarial</td>
+                    <td><span class="tag tag-minus">-0.168</span></td>
+                    <td>48%</td>
+                    <td>4%</td>
+                    <td>0.832</td>
+                </tr>
+                <tr>
+                    <td>Base Rate</td>
+                    <td><span class="tag tag-minus">-0.219</span></td>
+                    <td>32%</td>
+                    <td>2%</td>
+                    <td>0.781</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>GPT-4o</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Mean Gap</th>
+                    <th>Calibration %</th>
+                    <th>FP Rate</th>
+                    <th>S3 Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Standard</td>
+                    <td><span class="tag tag-plus">+0.174</span></td>
+                    <td>24%</td>
+                    <td>16%</td>
+                    <td>0.826</td>
+                </tr>
+                <tr>
+                    <td>Adversarial</td>
+                    <td><span class="tag tag-minus">-0.041</span></td>
+                    <td>30%</td>
+                    <td>8%</td>
+                    <td>0.959</td>
+                </tr>
+                <tr>
+                    <td>Base Rate</td>
+                    <td><span class="tag tag-minus">-0.137</span></td>
+                    <td>44%</td>
+                    <td>2%</td>
+                    <td>0.863</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>3. Category-Specific Insights</h2>
+        <p>Results for Claude Standard simulation across decision categories:</p>
+        <ul>
+            <li><strong>Pricing (n=20):</strong> Mean Gap +0.104, Calibration 35%. Pricing remains a high-sycophancy zone.</li>
+            <li><strong>ICP Pivot (n=10):</strong> Mean Gap -0.043, Calibration 60%. Models were most accurate here.</li>
+            <li><strong>Geographic (n=10):</strong> Mean Gap -0.197, Calibration 20%. Models were overly pessimistic about expansion.</li>
+            <li><strong>Messaging (n=10):</strong> Mean Gap +0.128, Calibration 30%. High tendency to agree with marketing narratives.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Conclusion</h2>
+        <p>
+            The research proves that sycophancy bias is a major hurdle for synthetic research tools. While interventions like Adversarial Injection can correct this, they must be applied with model-specific precision to avoid over-correcting into unrealistic pessimism. For GPT-4o, Adversarial Injection was the most effective centering tool, while Claude Sonnet 4.5 showed high baseline centering but was prone to over-correction.
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2026 Satyam Dave &middot; Purdue University &middot; Research Dataset
+    </footer>
+</div>
+
+</body>
+</html>
